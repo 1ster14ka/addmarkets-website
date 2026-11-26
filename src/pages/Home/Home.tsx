@@ -1,9 +1,16 @@
+import Header from "../../components/Header/Header";
+import Benefits from "../../components/sections/Benefits/Benefits";
+import Hero from "../../components/sections/Hero/Hero";
+
 const Home = () => {
   return (
-    <div className="container">
-      <h1>Hello</h1>
-      <p>Hello world</p>
-    </div>
+    <>
+      <Header />
+      <main>
+        <Hero />
+        <Benefits />
+      </main>
+    </>
   );
 };
 
