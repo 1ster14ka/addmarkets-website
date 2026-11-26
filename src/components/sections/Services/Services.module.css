@@ -1,0 +1,274 @@
+.services {
+  padding-block: 40px 60px;
+  background-color: #fff;
+}
+
+.heading {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.heading::before {
+  content: "";
+  display: block;
+
+  width: 70px;
+  height: 28px;
+  margin: 0 auto 8px;
+
+  background-image: radial-gradient(circle, #f58233 1.5px, transparent 2px);
+  background-size: 15px 13px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: var(--font-bold);
+  line-height: 1.3;
+  color: #346d9f;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  min-width: 0;
+  min-height: 120px;
+  padding: 12px;
+
+  border-radius: 16px;
+  background-color: #fff;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.09);
+
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition);
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
+}
+
+.cardContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.imageWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  width: 120px;
+  height: 120px;
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+
+  color: #585858;
+  white-space: nowrap;
+}
+
+.priceFrom {
+  font-size: 24px;
+  font-weight: var(--font-regular);
+}
+
+.priceValue {
+  font-size: 34px;
+  font-weight: var(--font-bold);
+  line-height: 1;
+}
+
+.currency {
+  align-self: flex-start;
+
+  font-size: 12px;
+  font-weight: var(--font-medium);
+}
+
+.priceLine {
+  width: 100%;
+  height: 3px;
+  margin-block: 8px;
+
+  overflow: hidden;
+  border-radius: 3px;
+  background-color: #dedede;
+}
+
+.priceLineFill {
+  display: block;
+  height: 100%;
+
+  border-radius: inherit;
+  background-color: #ff9050;
+}
+
+.cardImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cardTitle {
+  font-size: 12px;
+  font-weight: var(--font-medium);
+  line-height: 1.4;
+  color: #585858;
+}
+
+.action {
+  width: 100%;
+  min-width: 0;
+  margin-top: 16px;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-height: 60px;
+  padding: 14px 16px;
+
+  border-radius: 14px;
+
+  background: linear-gradient(180deg, #ff9d58 0%, #f77f29 100%);
+
+  color: #fff;
+  font-size: 12px;
+  font-weight: var(--font-semibold);
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-align: center;
+  text-transform: uppercase;
+
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition);
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(247, 127, 41, 0.25);
+}
+
+.button:focus-visible {
+  outline: 2px solid #168ee5;
+  outline-offset: 4px;
+}
+
+@media (min-width: 1024px) {
+  .card:nth-child(4n + 3),
+  .card:nth-child(4n + 4) {
+    position: relative;
+    left: 40px;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+  }
+  .services {
+    padding-block: 70px 80px;
+  }
+
+  .heading {
+    margin-bottom: 60px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+  }
+
+  .card {
+    min-height: 120px;
+    padding: 18px;
+  }
+
+  .priceValue {
+    font-size: 30px;
+  }
+
+  .cardTitle {
+    font-size: 13px;
+  }
+
+  .action {
+    grid-column: 2;
+    align-self: center;
+    margin-top: 0;
+  }
+
+  .button {
+    min-height: 80px;
+    border-radius: 20px;
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .card:nth-child(4n + 3),
+  .card:nth-child(4n + 4) {
+    left: 0;
+  }
+  .services {
+    padding-block: 80px 100px;
+  }
+
+  .heading {
+    margin-bottom: 64px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 48px;
+    row-gap: 40px;
+  }
+
+  .card {
+    min-height: 120px;
+    padding: 16px;
+  }
+
+  .cardContent {
+    width: 60%;
+  }
+
+  .action {
+    grid-column: 1 / -1;
+    justify-self: center;
+
+    width: 520px;
+    max-width: 100%;
+    margin-top: 24px;
+  }
+
+  .button {
+    min-height: 80px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .button {
+    transition: none;
+  }
+}
